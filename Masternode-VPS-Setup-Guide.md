@@ -2,7 +2,7 @@
 
 1. Get a VPS from a provider like DigitalOcean, Vultr, Linode, etc. 
    - Recommended VPS size: 512mb or 1gb RAM 
-   - For this tutorial, **it must be Ubuntu 16.04**
+   - **It must be Ubuntu 16.04 (Xenial)**
 2. Make sure you have a transaction of exactly 1000 ORE in your desktop cold wallet.
 
 ## Cold Wallet Setup Part 1
@@ -53,7 +53,7 @@ wget https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/master
 ```
 mn1 1.2.3.4:6270 7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 12345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0 
 ```
-10. Close and reopen your wallet.
+10. Save the file, exit your wallet and reopen your wallet.
 11. Go to the tab at the bottom that says "Tools"
 12. Go to the tab at the top that says "Console"
 13. Run the command:
