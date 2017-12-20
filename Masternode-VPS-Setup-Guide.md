@@ -49,7 +49,7 @@ wget https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/master
 6. The value on the left is your `txid` and the right is the `vout`
 7. Go the the tab at the bottom that says "Settings"
 8. Click "Open Masternode Configuration File"
-9. Add a line to the bottom of the file using the VPS IP, `private key`, `txid` and `vout`:
+9. Add a line to the bottom of the file using the VPS IP (with port 6270), `private key`, `txid` and `vout`:
 ```
 mn1 1.2.3.4:6270 7xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 12345678xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx 0 
 ```
