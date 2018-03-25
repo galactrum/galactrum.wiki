@@ -5,3 +5,11 @@ To update your masternode to the latest version of Galactrum, run the following 
 ```
 wget -O https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/masternode/update_masternode.sh && chmod +x update_masternode.sh && ./update_masternode.sh
 ```
+
+After the update is complete, you can verify it worked by running:
+
+``` galactrum-cli getinfo | grep '"version"'```
+
+The output of that should be:
+
+```  "version": 1010601,```
