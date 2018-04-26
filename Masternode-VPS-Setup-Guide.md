@@ -62,3 +62,5 @@ masternode start-alias mn1
 ```
 
 Congratulations, your setup should now be complete! [Ask for help in discord](https://discord.gg/zQcPK9G) if you need.
+
+**NOTE** Your masternode will likely start out as the status PRE_ENABLED, then it will go to WATCHDOG_EXPIRED for about an hour before becoming ENABLED.
