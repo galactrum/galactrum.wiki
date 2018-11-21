@@ -1,4 +1,4 @@
-***WARNING*** This guide is **only** for people who installed using the official install script. 
+***WARNING*** This guide is **only** for those who installed using the official install script. 
 
 
 To update your masternode to the latest version of Galactrum, run the following command as root (or user with sudo access):
