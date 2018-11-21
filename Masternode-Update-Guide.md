@@ -15,4 +15,4 @@ After the update is complete, you can verify it worked by running:
 
 The output of that should be:
 
-```  "version": 1020001,```
+```  "version": 1020101,```
