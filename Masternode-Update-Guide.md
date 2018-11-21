@@ -4,7 +4,7 @@
 To update your masternode to the latest version of Galactrum, run the following command as root (or user with sudo access):
 
 ```
-wget https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/masternode/update_masternode.sh -O update_masternode.sh && chmod +x update_masternode.sh && ./update_masternode.sh
+rm update_masternode.sh; wget https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/masternode/update_masternode.sh -O update_masternode.sh && chmod +x update_masternode.sh && ./update_masternode.sh
 ```
 
 
