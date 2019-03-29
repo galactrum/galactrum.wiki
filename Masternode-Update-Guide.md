@@ -11,8 +11,8 @@ wget https://raw.githubusercontent.com/galactrum/galactrum/master/contrib/master
 
 After the update is complete, you can verify it worked by running:
 
-``` galactrum-cli getinfo | grep '"version"'```
+``` galactrum-cli getnetworkinfo | grep '"version"'```
 
 The output of that should be:
 
-```  "version": 1020101,```
+```  "version": 1030001,```
