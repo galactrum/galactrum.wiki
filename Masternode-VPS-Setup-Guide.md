@@ -2,7 +2,7 @@
 
 1. Get a VPS from a provider like DigitalOcean, Vultr, Linode, etc. 
    - Recommended VPS size: 512mb or 1gb RAM 
-   - **It must be Ubuntu 16.04 (Xenial)**
+   - **It must be Ubuntu 18.04**
 2. Make sure you have a transaction of exactly 1000 ORE in your desktop cold wallet.
 
 ## Cold Wallet Setup Part 1
