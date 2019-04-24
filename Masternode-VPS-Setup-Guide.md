@@ -4,7 +4,7 @@
    - Recommended VPS size: 512mb or 1gb RAM 
    - **It must be Ubuntu 18.04**
 2. Make sure you have a transaction of exactly 1000 ORE in your desktop cold wallet in a legacy address (starts with a `G`).
-   - To create a legacy address from the console: `getnewaddress --legacy`
+   - To create a legacy address from the console: `getnewaddress "" legacy`
 
 ## Cold Wallet Setup Part 1
 
